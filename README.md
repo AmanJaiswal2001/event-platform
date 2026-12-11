@@ -2,7 +2,9 @@
 
 Organizations sign up, create events, design a public landing page without code, build a custom registration form, set ticket categories with seat limits, publish a shareable link, and manage participants from a dashboard. All registrations are free.
 
-**Live demo:** _add your deployment link_ · **Demo video:** _add your Loom / YouTube link_
+**Demo video:** [Watch on Google Drive](https://drive.google.com/file/d/1HJ2RdFoK4YFFMn_Q1WLl_S4VbVqNLLmD/view?usp=drive_link)
+
+**Live demo:** Not deployed. Run it locally with the steps below (works without installing MongoDB).
 
 ## Tech stack
 
